@@ -1,0 +1,21 @@
+2025-12-03 11:22:45 INFO  TC001_AccountRegistrationTest:16 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-12-03 11:22:46 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2025-12-03 11:22:47 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2025-12-03 11:22:47 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2025-12-03 11:22:49 INFO  TC001_AccountRegistrationTest:39 - Validating expected message..
+2025-12-03 11:22:49 INFO  TC001_AccountRegistrationTest:44 - Test passed
+2025-12-03 11:22:49 INFO  TC001_AccountRegistrationTest:51 - ***** Finished TC001_AccountRegistrationTest *****
+2025-12-03 11:30:16 INFO  TC001_AccountRegistrationTest:16 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-12-03 11:30:17 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2025-12-03 11:30:18 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2025-12-03 11:30:18 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2025-12-03 11:30:23 INFO  TC001_AccountRegistrationTest:39 - Validating expected message..
+2025-12-03 11:30:23 INFO  TC001_AccountRegistrationTest:44 - Test passed
+2025-12-03 11:30:23 INFO  TC001_AccountRegistrationTest:51 - ***** Finished TC001_AccountRegistrationTest *****
+2025-12-03 11:37:31 INFO  TC001_AccountRegistrationTest:16 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-12-03 11:37:32 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2025-12-03 11:37:32 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2025-12-03 11:37:32 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2025-12-03 11:37:34 INFO  TC001_AccountRegistrationTest:39 - Validating expected message..
+2025-12-03 11:37:35 INFO  TC001_AccountRegistrationTest:44 - Test passed
+2025-12-03 11:37:35 INFO  TC001_AccountRegistrationTest:51 - ***** Finished TC001_AccountRegistrationTest *****

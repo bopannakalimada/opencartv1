@@ -1,0 +1,5 @@
+# Created at 2025-12-03T11:22:35.648
+Boot Manifest-JAR contains absolute paths in classpath 'D:\javaEclipse\SeleniumWebDriver25\opencartv1\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
